@@ -1,10 +1,5 @@
 import 'package:flutter/widgets.dart';
 
-/// A single destination in a [FloatingCapsuleNavBar].
-///
-/// Supply either [icon] / [activeIcon] for a standard icon item, or provide
-/// a fully custom [child] widget (e.g. an avatar) which will be rendered
-/// instead of the icon.
 class CapsuleNavItem {
   const CapsuleNavItem({
     required this.label,
