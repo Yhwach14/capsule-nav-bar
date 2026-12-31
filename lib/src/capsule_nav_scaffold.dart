@@ -3,46 +3,7 @@ import 'package:flutter/material.dart';
 import 'capsule_nav_item.dart';
 import 'floating_capsule_nav_bar.dart';
 
-/// A [Scaffold] wrapper that pairs your page [body] with a
-/// [FloatingCapsuleNavBar] and handles the collapse-on-scroll behaviour
-/// automatically.
-///
-/// ### Minimal example
-///
-/// ```dart
-/// class MyApp extends StatefulWidget {
-///   @override
-///   State<MyApp> createState() => _MyAppState();
-/// }
-///
-/// class _MyAppState extends State<MyApp> {
-///   int _index = 0;
-///
-///   @override
-///   Widget build(BuildContext context) {
-///     return CapsuleNavScaffold(
-///       currentIndex: _index,
-///       onChanged: (i) => setState(() => _index = i),
-///       items: const [
-///         CapsuleNavItem(label: 'Home',   icon: Icons.home_outlined,   activeIcon: Icons.home_rounded),
-///         CapsuleNavItem(label: 'Search', icon: Icons.search_outlined, activeIcon: Icons.search_rounded),
-///         CapsuleNavItem(label: 'Profile',icon: Icons.person_outline,  activeIcon: Icons.person_rounded),
-///       ],
-///       body: IndexedStack(
-///         index: _index,
-///         children: const [HomePage(), SearchPage(), ProfilePage()],
-///       ),
-///     );
-///   }
-/// }
-/// ```
-///
-/// ### Collapse behaviour
-///
-/// The bar collapses to a single-icon pill when the user scrolls **down**
-/// and expands again when they scroll **up** or reach the top. This is driven
-/// by a [ScrollNotification] listener at depth 0, so it works with any
-/// scrollable widget inside [body] without any extra wiring.
+
 class CapsuleNavScaffold extends StatefulWidget {
   const CapsuleNavScaffold({
     super.key,
