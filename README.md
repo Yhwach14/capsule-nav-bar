@@ -20,6 +20,15 @@ A floating, frosted-glass capsule navigation bar for Flutter with smooth animati
 
 ## Preview
 
+**Scrolling Nav Bar:**
+
+<img width="351" height="263" alt="scrolling nav bar" src="https://github.com/user-attachments/assets/918db8b0-2e8c-4dab-bb5a-0b31f68860f1" />
+
+
+**Nav Bar while idle:**
+
+<img width="1173" height="202" alt="static nav bar" src="https://github.com/user-attachments/assets/533c0f98-41a9-4455-bca8-191f1db4fbf4" />
+
 
 ---
 
@@ -29,7 +38,7 @@ A floating, frosted-glass capsule navigation bar for Flutter with smooth animati
 
 ```yaml
 dependencies:
-  capsule_nav_bar: ^1.0.0
+  capsule_nav_bar: ^1.0.1
 ```
 
 ### Local path (if you cloned the repo)
