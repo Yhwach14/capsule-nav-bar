@@ -1,7 +1,9 @@
 name: capsule_nav_bar
-description: A floating, frosted-glass capsule navigation bar with auto-collapse on scroll and a scaffold wrapper.
+description: A floating, frosted-glass capsule navigation bar with auto-collapse on scroll, animated tab selection, and full dark mode support.
 version: 1.0.0
-homepage: https://github.com/aoesi/capsule_nav_bar
+homepage: https://github.com/Yhwach14/capsule_nav_bar
+repository: https://github.com/Yhwach14/capsule_nav_bar
+issue_tracker: https://github.com/Yhwach14/capsule_nav_bar/issues
 
 environment:
   sdk: ^3.0.0
