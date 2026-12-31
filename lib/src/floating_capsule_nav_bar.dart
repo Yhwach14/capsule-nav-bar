@@ -5,20 +5,6 @@ import 'package:flutter/services.dart';
 
 import 'capsule_nav_item.dart';
 
-/// A frosted-glass, pill-shaped floating navigation bar.
-///
-/// Typically used as [Scaffold.bottomNavigationBar], or via the higher-level
-/// [CapsuleNavScaffold] which handles the collapse-on-scroll behaviour for you.
-///
-/// ### Parameters
-///
-/// | Parameter          | Description |
-/// |--------------------|-------------|
-/// | [currentIndex]     | Index of the currently selected item. |
-/// | [onChanged]        | Called with the new index when a tab is tapped. |
-/// | [items]            | List of [CapsuleNavItem] destinations (2–5 recommended). |
-/// | [collapsed]        | When `true` the bar shrinks to show only the active icon. |
-/// | [onExpandRequested]| Called when the user taps the collapsed bar. |
 class FloatingCapsuleNavBar extends StatelessWidget {
   const FloatingCapsuleNavBar({
     super.key,
