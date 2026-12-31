@@ -1,8 +1,8 @@
-# capsule_nav_bar
+# Capsule Nav Bar
 
 A floating, frosted-glass capsule navigation bar for Flutter with smooth animations, auto-collapse on scroll, and full dark mode support.
 
-> Built and extracted from a real production app. Designed to drop into any Flutter project in minutes.
+> Built and designed to drop into any Flutter project in minutes.
 
 ---
 
@@ -20,14 +20,12 @@ A floating, frosted-glass capsule navigation bar for Flutter with smooth animati
 
 ## Preview
 
-> Add a screenshot or GIF here once you have one.
-> Tip: use [Licecap](https://www.cockos.com/licecap/) on Windows to record a GIF straight from your emulator.
 
 ---
 
 ## Installation
 
-### pub.dev (once published)
+### pub.dev 
 
 ```yaml
 dependencies:
@@ -142,7 +140,7 @@ Describes a single destination tab.
 
 | Property     | Type       | Required | Description                                                    |
 | ------------ | ---------- | -------- | -------------------------------------------------------------- |
-| `label`      | `String`   | ✅       | Shown as the accessibility / semantics label                   |
+| `label`      | `String`   | Yes       | Shown as the accessibility / semantics label                   |
 | `icon`       | `IconData` | —        | Icon displayed when the tab is not selected                    |
 | `activeIcon` | `IconData` | —        | Icon displayed when selected — falls back to `icon` if omitted |
 | `child`      | `Widget`   | —        | Replaces the icon entirely with a custom widget                |
@@ -204,8 +202,4 @@ To change the accent color, adjust `ColorScheme.primary` in your `ThemeData`.
 
 No third-party dependencies — only `flutter/material.dart` and `flutter/services.dart`.
 
----
 
-## License
-
-MIT — use it freely in personal and commercial projects.
