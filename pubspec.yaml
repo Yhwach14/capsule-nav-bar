@@ -1,0 +1,17 @@
+name: capsule_nav_bar
+description: A floating, frosted-glass capsule navigation bar with auto-collapse on scroll and a scaffold wrapper.
+version: 1.0.0
+homepage: https://github.com/aoesi/capsule_nav_bar
+
+environment:
+  sdk: ^3.0.0
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
