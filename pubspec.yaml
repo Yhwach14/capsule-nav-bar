@@ -1,9 +1,9 @@
-name: capsule_nav_bar
+name: floating_capsule_nav
 description: A floating, frosted-glass capsule navigation bar with auto-collapse on scroll, animated tab selection, and full dark mode support.
 version: 1.0.0
-homepage: https://github.com/Yhwach14/capsule_nav_bar
-repository: https://github.com/Yhwach14/capsule_nav_bar
-issue_tracker: https://github.com/Yhwach14/capsule_nav_bar/issues
+homepage: https://github.com/Yhwach14/floating_capsule_nav
+repository: https://github.com/Yhwach14/floating_capsule_nav
+issue_tracker: https://github.com/Yhwach14/floating_capsule_nav/issues
 
 environment:
   sdk: ^3.0.0

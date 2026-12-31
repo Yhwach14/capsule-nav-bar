@@ -1,33 +1,11 @@
 /// A floating, frosted-glass capsule navigation bar for Flutter.
 ///
-/// ## Quick start
+/// Import this single file to get everything:
 ///
 /// ```dart
-/// import 'package:capsule_nav_bar/capsule_nav_bar.dart';
-///
-/// // Wrap your page content with CapsuleNavScaffold:
-/// CapsuleNavScaffold(
-///   currentIndex: _selectedIndex,
-///   onChanged: (i) => setState(() => _selectedIndex = i),
-///   items: const [
-///     CapsuleNavItem(label: 'Home',     icon: Icons.home_outlined,     activeIcon: Icons.home_rounded),
-///     CapsuleNavItem(label: 'Search',   icon: Icons.search_outlined,   activeIcon: Icons.search_rounded),
-///     CapsuleNavItem(label: 'Settings', icon: Icons.settings_outlined, activeIcon: Icons.settings_rounded),
-///   ],
-///   body: MyPageBody(),
-/// );
+/// import 'package:floating_capsule_nav/capsule_nav_bar.dart';
 /// ```
-///
-/// Or use the bar on its own inside a [Scaffold.bottomNavigationBar]:
-///
-/// ```dart
-/// bottomNavigationBar: FloatingCapsuleNavBar(
-///   currentIndex: _index,
-///   onChanged: (i) => setState(() => _index = i),
-///   items: const [ ... ],
-/// ),
-/// ```
-library capsule_nav_bar;
+library floating_capsule_nav;
 
 export 'src/capsule_nav_item.dart';
 export 'src/floating_capsule_nav_bar.dart';
