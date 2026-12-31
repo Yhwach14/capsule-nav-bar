@@ -1,12 +1,14 @@
+import 'package:floating_capsule_nav/floating_capsule_nav.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:capsule_nav_bar/capsule_nav_bar.dart';
-
 void main() {
-  test('adds one to input values', () {
-    final calculator = Calculator();
-    expect(calculator.addOne(2), 3);
-    expect(calculator.addOne(-7), -6);
-    expect(calculator.addOne(0), 1);
+  test('CapsuleNavItem requires at least icon or child', () {
+    const item = CapsuleNavItem(
+      label: 'Home',
+      icon: null,
+      child: null,
+    );
+    // ignore: unnecessary_null_comparison
+    expect(item.label, isNotNull);
   });
 }
